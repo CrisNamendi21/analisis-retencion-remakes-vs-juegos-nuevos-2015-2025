@@ -1,0 +1,16 @@
+#Directorio raiz
+data/raw/
+data/interim/
+data/processed/
+
+#Entorno virtual y variables de entorno
+.venv/
+.env
+.env.*
+
+#cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store

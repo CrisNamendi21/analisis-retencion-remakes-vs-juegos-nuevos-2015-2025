@@ -1,0 +1,10 @@
+[project]
+name = "analisis-remakes-vs-ips-2015-2025"
+version = "0.1.0"
+description = "Analisis de remakes vs juegos nuevos del 2015 hasta el 2025"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+package = false
